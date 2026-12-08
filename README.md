@@ -27,7 +27,7 @@ gemini-explainer/
 
 1. **Clone the repository and enter the directory:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/gemini-explainer.git
+   git clone [https://github.com/AvocadoY/gemini-explainer.git](https://github.com/AvocadoY/gemini-explainer.git)
    cd gemini-explainer
    ```
 
